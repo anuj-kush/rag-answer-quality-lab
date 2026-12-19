@@ -1,0 +1,4 @@
+JavaScript is a programming language used to create
+interactive web applications.
+It runs in web browsers and also on servers through Node.js.
+JavaScript supports asynchronous programming.

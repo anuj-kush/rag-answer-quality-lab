@@ -1,0 +1,3 @@
+PostgreSQL is an open-source relational database system.
+It supports transactions, complex queries, indexing,
+JSON data, and strong data integrity.

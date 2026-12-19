@@ -1,0 +1,5 @@
+Retrieval-Augmented Generation combines information retrieval
+with large language models.
+A RAG system retrieves relevant document chunks
+and provides them as context to a language model.
+This helps generate answers grounded in external information.

@@ -1,0 +1,4 @@
+HTML stands for HyperText Markup Language.
+It defines the structure and content of web pages.
+HTML elements include headings, paragraphs, links, images,
+tables, and forms.

@@ -1,0 +1,153 @@
+
+[
+  {
+    "question": "What is Python?",
+    "expected_answer": "Python is a programming language.",
+    "expected_sources": ["python.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is Django and what is it used for?",
+    "expected_answer": "Django is a Python web framework.",
+    "expected_sources": ["django.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is FastAPI?",
+    "expected_answer": "FastAPI is a Python web framework for building APIs.",
+    "expected_sources": ["fastapi.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is Flask?",
+    "expected_answer": "Flask is a lightweight Python web framework.",
+    "expected_sources": ["flask.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is MySQL?",
+    "expected_answer": "MySQL is a relational database management system.",
+    "expected_sources": ["mysql.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is PostgreSQL?",
+    "expected_answer": "PostgreSQL is an open-source relational database.",
+    "expected_sources": ["postgresql.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is MongoDB?",
+    "expected_answer": "MongoDB is a NoSQL document database.",
+    "expected_sources": ["mongodb.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is SQL used for?",
+    "expected_answer": "SQL is used to manage and query relational databases.",
+    "expected_sources": ["sql.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is HTML?",
+    "expected_answer": "HTML structures content on web pages.",
+    "expected_sources": ["html.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is CSS used for?",
+    "expected_answer": "CSS styles and layouts web pages.",
+    "expected_sources": ["css.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is JavaScript?",
+    "expected_answer": "JavaScript is a programming language used to add interactivity to websites.",
+    "expected_sources": ["javascript.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is React?",
+    "expected_answer": "React is a JavaScript library for building user interfaces.",
+    "expected_sources": ["react.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is Node.js?",
+    "expected_answer": "Node.js is a JavaScript runtime.",
+    "expected_sources": ["nodejs.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is a REST API?",
+    "expected_answer": "A REST API enables communication between systems using HTTP.",
+    "expected_sources": ["rest_api.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is HTTP?",
+    "expected_answer": "HTTP is a protocol used for communication on the web.",
+    "expected_sources": ["http.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is Git?",
+    "expected_answer": "Git is a distributed version control system.",
+    "expected_sources": ["git.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is Docker?",
+    "expected_answer": "Docker is a platform for building and running containers.",
+    "expected_sources": ["docker.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is machine learning?",
+    "expected_answer": "Machine learning enables systems to learn patterns from data.",
+    "expected_sources": ["machine_learning.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is deep learning?",
+    "expected_answer": "Deep learning uses neural networks with multiple layers.",
+    "expected_sources": ["deep_learning.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is retrieval-augmented generation?",
+    "expected_answer": "RAG combines information retrieval with language generation.",
+    "expected_sources": ["rag.txt"],
+    "answerable": true
+  },
+  {
+    "question": "What is Java?",
+    "expected_answer": "",
+    "expected_sources": [],
+    "answerable": false
+  },
+  {
+    "question": "Who invented the telephone?",
+    "expected_answer": "",
+    "expected_sources": [],
+    "answerable": false
+  },
+  {
+    "question": "What is the capital of Japan?",
+    "expected_answer": "",
+    "expected_sources": [],
+    "answerable": false
+  },
+  {
+    "question": "What is the population of India?",
+    "expected_answer": "",
+    "expected_sources": [],
+    "answerable": false
+  },
+  {
+    "question": "Who won the FIFA World Cup in 2022?",
+    "expected_answer": "",
+    "expected_sources": [],
+    "answerable": false
+  }
+]

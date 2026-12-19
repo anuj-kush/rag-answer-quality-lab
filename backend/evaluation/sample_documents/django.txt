@@ -1,0 +1,4 @@
+Django is a high-level Python web framework.
+It follows the Model-View-Template architecture.
+Django includes an ORM, authentication system, admin panel,
+and built-in security features.

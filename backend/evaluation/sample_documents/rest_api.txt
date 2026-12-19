@@ -1,0 +1,3 @@
+REST stands for Representational State Transfer.
+REST APIs expose resources through HTTP endpoints.
+Common HTTP methods include GET, POST, PUT, PATCH, and DELETE.

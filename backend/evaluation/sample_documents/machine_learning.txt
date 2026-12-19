@@ -1,0 +1,4 @@
+Machine learning is a field of artificial intelligence.
+It enables systems to learn patterns from data.
+Common approaches include supervised, unsupervised,
+and reinforcement learning.

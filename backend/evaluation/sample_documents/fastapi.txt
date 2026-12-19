@@ -1,0 +1,4 @@
+FastAPI is a modern Python web framework for building APIs.
+It uses Python type hints and supports asynchronous programming.
+FastAPI automatically generates interactive API documentation
+using the OpenAPI specification.

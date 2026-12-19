@@ -1,0 +1,4 @@
+CSS stands for Cascading Style Sheets.
+It controls the presentation and layout of web pages.
+CSS supports colors, fonts, spacing, responsive layouts,
+and animations.

@@ -1,0 +1,37 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# ChromaDB
+backend/chroma_db/
+
+# Python generated files
+*.log
+.coverage
+htmlcov/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+# Uploaded and extracted runtime documents
+backend/data/documents/
+
+# Evaluation generated results
+backend/evaluation/results/

@@ -1,0 +1,4 @@
+HTTP stands for Hypertext Transfer Protocol.
+It defines communication between clients and web servers.
+HTTP status codes include 200 for success,
+404 for not found, and 500 for server errors.

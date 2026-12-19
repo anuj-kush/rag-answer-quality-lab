@@ -1,0 +1,4 @@
+MongoDB is a NoSQL document database.
+It stores data in flexible BSON documents.
+MongoDB is commonly used in applications that need
+flexible schemas and scalable data storage.

@@ -1,0 +1,3 @@
+Docker is a platform for containerizing applications.
+Containers package application code and dependencies together.
+Docker images are used to create and run containers.

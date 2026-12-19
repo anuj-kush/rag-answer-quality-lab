@@ -1,0 +1,3 @@
+MySQL is a relational database management system.
+It stores data in tables containing rows and columns.
+SQL is used to create, read, update, and delete MySQL records.

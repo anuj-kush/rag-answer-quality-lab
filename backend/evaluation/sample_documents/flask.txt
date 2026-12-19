@@ -1,0 +1,3 @@
+Flask is a lightweight Python web framework.
+It provides routing and request handling with minimal setup.
+Developers can extend Flask using third-party packages.
